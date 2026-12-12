@@ -1,0 +1,21 @@
+{
+  "name": "story-cast",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "อ่านเรื่องเล่าจาก PDF/EPUB/DOCX/TXT แล้วสร้างตัวละครเป็น AI agent (AGENTS.md, Claude Code, Ollama, character card)",
+  "scripts": {
+    "ingest": "node tools/ingest.mjs",
+    "knowledge": "node tools/knowledge.mjs",
+    "check": "node tools/check.mjs",
+    "export": "node tools/export.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "fflate": "^0.8.4",
+    "linkedom": "^0.18.15",
+    "mammoth": "^1.13.1",
+    "pdfjs-dist": "^5.7.284",
+    "yaml": "^2.9.1"
+  }
+}

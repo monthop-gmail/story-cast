@@ -1,0 +1,18 @@
+# repo ระบบ (public) เป็น allowlist: ไฟล์ที่ไม่ได้ระบุจะไม่เข้า git
+# เนื้อหาหนังสือและตัวละครอยู่ใน books/ → repo private (tools/content-git.sh)
+/*
+!/.gitignore
+!/AGENTS.md
+!/CLAUDE.md
+!/README.md
+!/package.json
+!/package-lock.json
+!/.claude/
+/.claude/*
+!/.claude/skills/
+!/tools/
+!/templates/
+!/vendor/
+!/docs/
+!/test/
+__pycache__/
